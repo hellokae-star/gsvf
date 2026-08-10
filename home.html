@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tips by Nadine | Nail Salon & Booking</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="homestyle.css">
+
+</head>
+
+<body class="home-body">
+
+    <header class="main-header">
+
+        <nav class="nav">
+
+            <a href="index.html" class="brand">
+                <span class="brand-tips">TIPS</span>
+                <span class="brand-nadine">by Nadine</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+
+                <a href="#home" class="active">Home</a>
+                <a href="#services">Services</a>
+                <a href="#terms">Terms and Conditions</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main class="home">
+
+        <section id="home" class="home-hero">
+
+            <h1>Your Secret Nail Tech</h1>
+
+            <p>
+                Hi, I'm Nadine, a Level 3 Certified Russian Manicure Nail Tech focused on percision, cleanliness, and enhancing natural nail health.
+                <br>
+                I offer Russian Manicure and Dual Form Services tailored to your nails and style, with every set crafted carefully for a polish, refined finish.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script>
+
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        // Open / close hamburger menu
+        menuToggle.addEventListener('click', function () {
+            navLinks.classList.toggle('show');
+        });
+
+        // Close menu when a navigation link is clicked
+        const links = navLinks.querySelectorAll('a');
+
+        links.forEach(function (link) {
+            link.addEventListener('click', function () {
+                navLinks.classList.remove('show');
+            });
+        });
+
+        // Close menu when scrolling
+        window.addEventListener('scroll', function () {
+            navLinks.classList.remove('show');
+        });
+
+    </script>
+
+</body>
+
+</html>

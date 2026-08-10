@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.home-body {
+    height: auto;
+    overflow: auto;
+    display: block;
+    background-color: #faf6f1;
+}
+
+.main-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: rgb(94, 53, 29);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.nav {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 10px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    font-family: 'Poppins', 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-decoration: none;
+    display: flex;
+    align-items: baseline;
+    gap: 0.4rem;
+    opacity: 10;
+}
+
+.brand:hover {
+    opacity: 0.6;
+}
+
+.brand-tips {
+    font-family: 'Poppins', 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 600;
+    font-size: 25px;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.brand-nadine {
+    font-family: 'Great Vibes', 'Brush Script MT', cursive;
+    font-size: 19px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    color: rgb(241, 239, 238);
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    font-family: 'Poppins', 'Gill Sans', sans-serif;
+    color: rgb(241, 239, 238);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    padding: 0.25rem 0;
+    transition: color 0.2s, border-bottom 0.2s;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #fff;
+    border-bottom: 2px solid rgb(241, 239, 238);
+}
+
+.home {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+.home-hero {
+    text-align: center;
+    padding: 4rem 1rem;
+    border-radius: 12px;
+    background: linear-gradient(
+        rgba(94, 53, 29, 0.85),
+        rgba(94, 53, 29, 0.603)
+    ), url('image/background.jpg') center/cover no-repeat;
+    color: #fff;
+    margin-bottom: 2rem;
+}
+
+.home-hero h1 {
+    font-family: 'Great Vibes', 'Brush Script MT', cursive;
+    font-size: clamp(30px, 5vw, 50px);
+    font-weight: 100;
+    letter-spacing: 5px;
+    margin-bottom: 2rem;
+}
+
+.home-hero p {
+    font-family: 'Poppins', 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: clamp(10px, 1.3vw, 13px);
+    font-weight: 100;
+    max-width: 1200px;
+    margin: 0 auto;
+    letter-spacing: 1px;
+}
+
+/* ========================================
+HAMBURGER MENU
+Only appears when screen is 900px or smaller
+======================================== */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: rgb(241, 239, 238);
+    font-size: 28px;
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+/* ========================================
+TABLET / SMALL LAPTOP
+======================================== */
+
+@media (max-width: 900px) {
+
+    .nav {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 0;
+        padding-top: 10px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .nav-links a {
+        width: 100%;
+        padding: 10px 0;
+        text-align: center;
+    }
+
+}
+
+/* ========================================
+SMALLER PHONES
+======================================== */
+
+@media (max-width: 500px) {
+
+    .nav {
+        padding: 10px 20px;
+    }
+
+    .brand-tips {
+        font-size: 21px;
+        letter-spacing: 7px;
+    }
+
+    .brand-nadine {
+        font-size: 17px;
+        letter-spacing: 4px;
+    }
+
+    .menu-toggle {
+        font-size: 25px;
+    }
+
+}
